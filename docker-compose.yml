@@ -1,0 +1,74 @@
+# PI V-B - Pé Fresco Social Analytics
+# Pipeline: Python (coleta) -> HDFS (data lake) -> Hive (HiveQL) -> CSV agregado -> Streamlit
+name: pi-vb-pe-fresco
+
+x-hadoop-env: &hadoop-env
+  CORE-SITE.XML_fs.defaultFS: hdfs://namenode:8020
+  CORE-SITE.XML_fs.default.name: hdfs://namenode:8020
+  HDFS-SITE.XML_dfs.namenode.rpc-address: namenode:8020
+  HDFS-SITE.XML_dfs.namenode.name.dir: file:///hadoop/dfs/name
+  HDFS-SITE.XML_dfs.datanode.data.dir: file:///hadoop/dfs/data
+  HDFS-SITE.XML_dfs.replication: "1"
+  HDFS-SITE.XML_dfs.permissions.enabled: "false"
+  HDFS-SITE.XML_dfs.namenode.datanode.registration.ip-hostname-check: "false"
+
+services:
+  namenode:
+    image: apache/hadoop:3.4.1
+    hostname: namenode
+    user: root
+    command: ["bash", "-c", "[ -f /hadoop/dfs/name/current/VERSION ] || hdfs namenode -format -nonInteractive -force; exec hdfs namenode"]
+    environment:
+      <<: *hadoop-env
+    volumes:
+      - hdfs_name:/hadoop/dfs/name
+      - ./dados:/dados_locais:ro
+      - ./config:/config_local:ro
+    ports:
+      - "127.0.0.1:9870:9870"
+    healthcheck:
+      test: ["CMD-SHELL", "hdfs dfs -ls / >/dev/null 2>&1"]
+      interval: 10s
+      timeout: 20s
+      retries: 30
+      start_period: 30s
+
+  datanode:
+    image: apache/hadoop:3.4.1
+    hostname: datanode
+    user: root
+    command: ["hdfs", "datanode"]
+    environment:
+      <<: *hadoop-env
+    volumes:
+      - hdfs_data:/hadoop/dfs/data
+    depends_on:
+      namenode:
+        condition: service_healthy
+
+  hive:
+    image: apache/hive:4.0.1
+    hostname: hive
+    environment:
+      SERVICE_NAME: hiveserver2
+      HIVE_CUSTOM_CONF_DIR: /hive_custom_conf
+    volumes:
+      - ./config/hive:/hive_custom_conf:ro
+      - ./hive/sql:/opt/sql:ro
+      - ./dashboard/dados:/export
+    ports:
+      - "127.0.0.1:10000:10000"
+      - "127.0.0.1:10002:10002"
+    depends_on:
+      namenode:
+        condition: service_healthy
+    healthcheck:
+      test: ["CMD-SHELL", "bash -c 'echo > /dev/tcp/localhost/10000'"]
+      interval: 15s
+      timeout: 5s
+      retries: 30
+      start_period: 60s
+
+volumes:
+  hdfs_name:
+  hdfs_data:

@@ -1,0 +1,35 @@
+tipo,termo,padrao,buscar_bluesky
+marca,Olympikus,olympikus,1
+marca,Nike,\bnike\b,1
+marca,Moleca,\bmoleca\b,1
+marca,Havaianas,havaianas,1
+marca,Under Armour,under ?armour,1
+marca,Beira Rio,beira[ -]?rio,1
+marca,Via Marte,via ?marte,1
+marca,Via Júpiter,via ?j[uú]piter,1
+marca,Klin,\bklin\b,1
+marca,Kidy,\bkidy\b,1
+marca,Pé com Pé,p[eé] com p[eé],1
+marca,Modare,\bmodare\b,1
+marca,Usaflex,usaflex,1
+marca,Mizuno,mizuno,1
+categoria,Tênis,\bt[eê]nis\b,1
+categoria,Chinelo,\bchinel(o|os|inho)\b,1
+categoria,Sandália,\bsand[aá]lia(s)?\b,1
+categoria,Infantil,(cal[cç]ado|t[eê]nis|sand[aá]lia|chinelo)s? infant|infantil,1
+categoria,Bota,\bbota(s)?\b,0
+categoria,Sapatilha,\bsapatilha(s)?\b,1
+categoria,Rasteirinha,\brasteir(a|inha)(s)?\b,1
+categoria,Sapato,\bsapato(s)?\b,1
+categoria,Sapatênis,sapat[eê]nis,1
+sazonal,Natal,\bnatal(ino|ina)?\b|presente de natal,0
+sazonal,Ano Novo,ano novo|r[eé]veill?on,0
+sazonal,Verão / praia,\bver[aã]o\b|\bpraia\b,0
+sazonal,Volta às aulas,volta [aà]s aulas|material escolar|t[eê]nis escolar,1
+sazonal,Black Friday,black ?friday,0
+sazonal,Carnaval,\bcarnaval\b,0
+sazonal,Dia das Crianças,dia das crian[cç]as,0
+intencao,Preço,\bpre[cç]o\b|\bvalor\b|quanto (custa|t[aá]|sai)|\br\$,0
+intencao,Tamanho / numeração,\btamanho\b|numera[cç][aã]o|\bn[uú]mero\b|\bn[ºo]? ?\d{2}\b,0
+intencao,Disponibilidade,\btem (no|na|em|esse|essa|outr)|dispon[ií]vel|chegou,0
+intencao,Entrega / loja,\bentrega|\bfrete\b|\bendere[cç]o\b|onde fica|\bloja\b,0

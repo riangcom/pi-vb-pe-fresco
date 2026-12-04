@@ -1,0 +1,21 @@
+origem,dia_semana_num,dia_semana,faixa,posts,engajamento_medio,alcance_medio
+real,1,Domingo,1. Manhã (0h-12h),5,4.4,274.0
+real,1,Domingo,3. Noite (18h-24h),2,20.5,367.0
+real,2,Segunda,1. Manhã (0h-12h),10,11.9,315.0
+real,2,Segunda,2. Tarde (12h-18h),20,13.7,349.0
+real,2,Segunda,3. Noite (18h-24h),17,10.7,292.0
+real,3,Terça,1. Manhã (0h-12h),11,20.7,296.0
+real,3,Terça,2. Tarde (12h-18h),14,36.9,500.0
+real,3,Terça,3. Noite (18h-24h),16,11.5,228.0
+real,4,Quarta,1. Manhã (0h-12h),11,9.1,262.0
+real,4,Quarta,2. Tarde (12h-18h),39,12.1,276.0
+real,4,Quarta,3. Noite (18h-24h),18,7.9,231.0
+real,5,Quinta,1. Manhã (0h-12h),9,25.8,472.0
+real,5,Quinta,2. Tarde (12h-18h),29,24.0,381.0
+real,5,Quinta,3. Noite (18h-24h),16,16.1,267.0
+real,6,Sexta,1. Manhã (0h-12h),11,23.5,407.0
+real,6,Sexta,2. Tarde (12h-18h),19,14.8,341.0
+real,6,Sexta,3. Noite (18h-24h),14,7.1,197.0
+real,7,Sábado,1. Manhã (0h-12h),18,14.8,348.0
+real,7,Sábado,2. Tarde (12h-18h),9,17.8,279.0
+real,7,Sábado,3. Noite (18h-24h),7,9.6,147.0

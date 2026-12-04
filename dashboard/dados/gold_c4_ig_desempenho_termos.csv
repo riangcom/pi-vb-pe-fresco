@@ -1,0 +1,22 @@
+origem,tipo,termo,posts,curtidas_media,comentarios_media,engajamento_medio,alcance_medio
+real,categoria,Bota,8,27.6,2.9,33.4,503.0
+real,categoria,Chinelo,8,4.8,0.3,5.4,313.0
+real,categoria,Infantil,6,4.7,0.2,5.3,186.0
+real,categoria,Rasteirinha,4,5.8,0.3,6.5,285.0
+real,categoria,Sandália,38,6.9,0.3,7.8,210.0
+real,categoria,Sapatilha,13,11.1,3.2,14.8,219.0
+real,categoria,Sapato,13,10.2,0.4,11.2,275.0
+real,categoria,Sapatênis,4,5.0,0.0,5.8,217.0
+real,categoria,Tênis,26,7.2,0.2,8.3,245.0
+real,marca,Beira Rio,5,6.2,0.2,6.4,239.0
+real,marca,Klin,10,7.5,0.5,12.4,173.0
+real,marca,Mizuno,6,6.7,0.7,8.5,263.0
+real,marca,Modare,7,11.0,0.4,12.9,303.0
+real,marca,Moleca,10,7.5,0.3,8.3,308.0
+real,marca,Nike,3,6.7,0.0,6.7,153.0
+real,marca,Olympikus,5,7.2,0.8,8.2,286.0
+real,sazonal,Ano Novo,4,32.0,5.3,37.5,386.0
+real,sazonal,Black Friday,2,30.0,2.0,34.5,410.0
+real,sazonal,Dia das Crianças,6,3.7,0.0,3.8,149.0
+real,sazonal,Natal,17,22.2,1.6,27.2,311.0
+real,sazonal,Volta às aulas,3,8.7,0.0,9.0,287.0
